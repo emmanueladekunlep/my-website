@@ -1,5 +1,26 @@
-User-agent: *
-Allow: /
-Disallow: /404.html
+User-agent:*
+Allow:/
+Disallow:/404.html
 
-Sitemap: https://emmanueladekunlepeace.com/sitemap.xml
+Sitemap:https://emmanueladekunlepeace.com/sitemap.xml
+
+#AIcrawlers
+User-agent:GPTBot
+Allow:/llms.txt
+Allow:/llms-full.txt
+
+User-agent:ChatGPT-User
+Allow:/llms.txt
+Allow:/llms-full.txt
+
+User-agent:ClaudeBot
+Allow:/llms.txt
+Allow:/llms-full.txt
+
+User-agent:Google-Extended
+Allow:/llms.txt
+Allow:/llms-full.txt
+
+User-agent:MetaAI
+Allow:/llms.txt
+Allow:/llms-full.txt

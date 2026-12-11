@@ -1,0 +1,13 @@
+#EmmanuelAdekunlePeace
+
+>Full-StackDeveloper,Authorof25+books,BrandingStrategist,FounderofLabelReachAdvertisingLtd.
+>Buildswebsites,e-commercestores,databases,schoolCBTsystems,andpublishesbooksonAmazonKDP.
+>Contact:emmanueladekunlep@gmail.com
+>Portfolio:https://my-website-eapeace.vercel.app/
+>GitHub:https://github.com/emmanueladekunlep
+
+##Docs
+-[Fullprofile](llms-full.txt)
+-[Portfolio](portfolio.html)
+-[About](about.html)
+-[Books](books.html)
